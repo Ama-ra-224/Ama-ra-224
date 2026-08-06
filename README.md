@@ -40,7 +40,7 @@ Investigated a Business Email Compromise campaign targeting a logistics company.
 ---
 
 ### 🖥️ SIEM-Based Log Monitoring & Incident Response
-Deployed and configured Wazuh and Elastic SIEM for multi-source log correlation. Defined custom detection rules and prepared a formal incident response plan with escalation and containment steps.
+Deployed and configured Wazuh and Elastic SIEM for multi-source log correlation. Defined custom detection rules and prepared a formal incident response plan with escalation and containment steps. AND MORE PROJECTS.
 
 `Wazuh` `Elastic SIEM` `Incident Response`
 
@@ -67,6 +67,7 @@ Deployed and configured Wazuh and Elastic SIEM for multi-source log correlation.
 - ✅ Cisco — Introduction to Cybersecurity
 - ✅ AltSchool Africa — Diploma in Cybersecurity
 - ✅ Thinkcloudly — Splunk Bootcamp
+- ✅ Cyberops certificate - Cisco
   
 
 ---
@@ -75,7 +76,6 @@ Deployed and configured Wazuh and Elastic SIEM for multi-source log correlation.
 
 - SOC Analyst Pathway — LetsDefend
 - Jr Cybersecurity Analyst — Netacad
-- CyBlack SOC Academy
 - TryHackMe Cybersecurity Defence Pathway
 - CCNA 2 & 3
 
